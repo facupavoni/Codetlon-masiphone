@@ -1,0 +1,20 @@
+# Node / Frontend
+MasiPhoneFE/node_modules/
+MasiPhoneFE/dist/
+MasiPhoneFE/.vite/
+MasiPhoneFE/.env
+MasiPhoneFE/.env.*.local
+MasiPhoneFE/.next/
+MasiPhoneFE/out/
+
+# .NET / Backend
+MasiPhoneBE/bin/
+MasiPhoneBE/obj/
+MasiPhoneBE/.vs/
+MasiPhoneBE/**/appsettings.*.local.json
+MasiPhoneBE/**/appsettings.Development.json
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
